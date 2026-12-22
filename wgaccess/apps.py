@@ -4,12 +4,12 @@
 from django.apps import AppConfig
 
 # AA Example App
-from example import __version__
+from wgaccess import __version__
 
 
 class ExampleConfig(AppConfig):
     """App Config"""
 
-    name = "example"
-    label = "example"
-    verbose_name = f"Example App v{__version__}"
+    name = "wgaccess"
+    label = "wgaccess"
+    verbose_name = f"WGaccess v{__version__}"

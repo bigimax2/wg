@@ -5,12 +5,12 @@ requires = [
 ]
 
 [project]
-name = "aa-example-plugin"
+name = "wgaccess"
 description = "Example Plugin for Alliance Auth (GitHub Version)"
 readme = "README.md"
 keywords = [
     "allianceauth",
-    "example",
+    "wgaccess",
 ]
 license = { file = "LICENSE" }
 authors = [
@@ -46,9 +46,9 @@ urls.Changelog = "https://github.com/ppfeufer/aa-example-plugin/blob/master/CHAN
 urls.Tracker = "https://github.com/ppfeufer/aa-example-plugin/issues"
 
 [tool.hatch]
-version.path = "example/__init__.py"
+version.path = "wgaccess/__init__.py"
 build.include = [
-    "/example",
+    "/wgaccess",
 ]
 
 [tool.isort]

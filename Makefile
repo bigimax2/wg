@@ -1,5 +1,5 @@
-appname = example
-package = example
+appname = WGaccess
+package = WGaccess
 
 # Default goal
 .DEFAULT_GOAL := help
